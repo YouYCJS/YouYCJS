@@ -83,6 +83,7 @@
 | 프로젝트 | 내용 | 언어 |
 |---|---|---|
 | [Auto Shutdown Timer](https://github.com/YouYCJS/Personal-AutoShutdownTimer) | PC 예약 종료·재시작·절전 타이머 | Python |
+| [Palworld Mods](https://github.com/YouYCJS/Personal-Palworld-Mods) | 팰월드 UE4SS 모드 — 팰 상자 IV 자동 표시, 지도 안개 걷기 | Lua |
 
 **분류별로 모아 보기:**
 [PCB](https://github.com/YouYCJS?tab=repositories&q=topic%3Apcb) ·
@@ -92,7 +93,8 @@
 [STM32](https://github.com/YouYCJS?tab=repositories&q=topic%3Astm32) ·
 [ESP32](https://github.com/YouYCJS?tab=repositories&q=topic%3Aesp32) ·
 [Arduino](https://github.com/YouYCJS?tab=repositories&q=topic%3Aarduino) ·
-[Python](https://github.com/YouYCJS?tab=repositories&q=topic%3Apython)
+[Python](https://github.com/YouYCJS?tab=repositories&q=topic%3Apython) ·
+[게임 모드](https://github.com/YouYCJS?tab=repositories&q=topic%3Agame-mod)
 
 ---
 
