@@ -55,9 +55,9 @@
 | 1 | [24V Dual Motor Driver](https://github.com/YouYCJS/Personal-24V-SinglePhase-DualMotorDriver) | ESP32-S3 + BTS7960, 첫 듀얼 드라이버 | Altium |
 | 2 | [48V Dual Motor Driver (V1)](https://github.com/YouYCJS/Personal-48V-SinglePhase-DualMotorDriver) | ESP32 컨트롤 보드 + 4층 파워 보드, 부품 스펙업 | Altium |
 | 3 | [48V Dual Motor Driver V2](https://github.com/YouYCJS/Personal-48V-SinglePhase-DualMotorDriver-V2) | 제조 공정 제약으로 2층 재설계 | Altium |
-| 4 | 🔒 48V Dual Motor Driver V3 | 로터·스테이터 한 장 통합, 하드웨어 보호회로 | KiCad |
-| 5 | 🔒 Nucleo Carrier V1 | STM32H755 Nucleo 제어보드 | KiCad |
-| 6 | 🔒 Motor Firmware STM32H755 | ESP32 → STM32 듀얼코어 펌웨어 이식 | C · Python |
+| 4 | [48V Dual Motor Driver V3](https://github.com/YouYCJS/Personal-48V-SinglePhase-DualMotorDriver-V3) | 로터·스테이터 한 장 통합, 하드웨어 보호회로 | KiCad |
+| 5 | [Nucleo Carrier V1](https://github.com/YouYCJS/Personal-MotorDriver-NucleoCarrier-V1) | STM32H755 Nucleo 제어보드 | KiCad |
+| 6 | [Motor Firmware STM32H755](https://github.com/YouYCJS/Personal-MotorDriver-Firmware-STM32H755) | ESP32 → STM32 듀얼코어 펌웨어 이식 | C · Python |
 
 #### 🔌 PCB 설계 — 센서 · 의뢰 · 로봇 보드
 
